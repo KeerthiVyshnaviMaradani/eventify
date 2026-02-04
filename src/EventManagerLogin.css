@@ -1,0 +1,54 @@
+.manager-bg {
+  min-height: 100vh;
+  background: linear-gradient(to right, #2193b0, #6dd5ed);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.manager-card {
+  background: white;
+  width: 400px;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+.manager-card h2 {
+  text-align: center;
+  margin-bottom: 5px;
+}
+
+.sub {
+  text-align: center;
+  color: gray;
+  margin-bottom: 20px;
+}
+
+.manager-card input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.manager-card input:focus {
+  outline: none;
+  border-color: #2193b0;
+}
+
+.manager-card button {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(to right, #2193b0, #6dd5ed);
+  border: none;
+  color: white;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.manager-card button:hover {
+  opacity: 0.9;
+}

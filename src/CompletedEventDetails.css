@@ -1,0 +1,72 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f3f5fa;
+}
+
+/* Hero */
+.hero {
+  height: 350px;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.overlay {
+  background: rgba(0, 0, 0, 0.6);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+}
+
+/* Info Section */
+.info-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  width: 90%;
+  max-width: 1000px;
+  margin: 40px auto;
+}
+
+.info-box {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+.info-box ul {
+  padding-left: 20px;
+}
+
+/* Gallery */
+.gallery {
+  width: 90%;
+  max-width: 1000px;
+  margin: 40px auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+
+.gallery img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+/* Review */
+.review-box {
+  width: 90%;
+  max-width: 1000px;
+  margin: 40px auto;
+  background: #667eea;
+  color: white;
+  padding: 30px;
+  border-radius: 12px;
+  text-align: center;
+}
